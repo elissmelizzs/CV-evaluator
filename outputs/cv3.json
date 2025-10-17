@@ -1,0 +1,9 @@
+{
+  "match_score": 0,
+  "summary": "CV nav atpazīts vai satur nepietiekamu informāciju.",
+  "strengths": [],
+  "missing_requirements": [
+    "Visas JD prasības"
+  ],
+  "verdict": "not a match"
+}
